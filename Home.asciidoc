@@ -2,6 +2,7 @@
 
 link:https://www.youtube.com/watch?v=5VH5zMAySsU[紹介動画]
 
+
 == 基本操作
 
 鍛刀::
@@ -17,12 +18,12 @@ link:https://www.youtube.com/watch?v=5VH5zMAySsU[紹介動画]
   火打石、紙x4、棒で打粉をクラフトできます。 +
   打粉で刀剣男士を右クリックすると体力を回復できます。 +
 
-## 刀剣男士のテクスチャ
-
-MODには刀剣男士のテクスチャを**含みません**。 +
-使いたいテクスチャをlink:https://github.com/toukencraft/ResourcepackTemplate[リソースパック]で取り込んでください。 +
 
 ## Q&A
+
+刀剣男士の見た目が市松模様です::
+MODには刀剣男士のテクスチャを含みません。 +
+使いたいテクスチャをlink:https://github.com/toukencraft/ResourcepackTemplate[リソースパック]で取り込んでください。 +
 
 Forgeなど他のMOD Loaderに対応しますか？:: 
 対応予定はありません。 +
