@@ -22,3 +22,18 @@ link:https://www.youtube.com/watch?v=5VH5zMAySsU[紹介動画]
 MODには刀剣男士のテクスチャを**含みません**。 +
 使いたいテクスチャをlink:https://github.com/toukencraft/ResourcepackTemplate[リソースパック]で取り込んでください。 +
 
+## Q&A
+
+Forgeなど他のMOD Loaderに対応しますか？:: 
+対応予定はありません。 +
+link:https://modrinth.com/mod/forgified-fabric-api[Forgified Fabric API]などをお試しください。
+
+1.20.1より前のバージョンに対応しますか？::
+対応予定はありません。
+
+1.20.1より後のバージョンに対応しますか？::
+自分が遊んでいる主要なMODが対応し始めたら、1.21以降に対応するかもしれません。 +
+あまり期待せずにお待ちください。
+
+初期刀以外の刀剣は追加されますか？::
+配布可能なテクスチャを頂ければ追加します。
