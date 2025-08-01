@@ -39,4 +39,5 @@ link:https://modrinth.com/mod/connector[Sinytra Connector]を用いるとForge/N
 あまり期待せずにお待ちください。
 
 初期刀以外の刀剣は追加されますか？::
+作成者がドット絵を描けないため取り組んでいません。 +
 配布可能なテクスチャを頂ければ追加します。
