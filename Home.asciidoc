@@ -8,7 +8,7 @@ link:https://www.youtube.com/watch?v=5VH5zMAySsU[紹介動画]
 鍛刀::
   作業台に木炭、鉄インゴット、水入りバケツ、火打石を配置します。 +
   素材の並びに応じた刀剣が入手できます。 +
-  レシピの確認にはlink:https://modrinth.com/mod/jei[JEI]などをお勧めします。
+  link:https://modrinth.com/mod/jei[JEI]などのレシピMODを使用することをお勧めします。
 顕現::
   刀剣を持って右クリックすると、刀剣男士を顕現します。 +
   手を空けて刀剣男士を右クリックすると、刀剣に戻すことができます。 +
